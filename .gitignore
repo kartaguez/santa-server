@@ -1,3 +1,13 @@
+# Secrets
 .env
 .env.*
+
+# Dépendances Node
+node_modules/
+
+# Audio généré dynamiquement
+audio/*
+
+# Logs éventuels
+*.log
 
