@@ -1,0 +1,11 @@
+{
+  "name": "santa-server",
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "microsoft-cognitiveservices-speech-sdk": "^1.47.0",
+    "openai": "^4.0.0"
+  }
+}
